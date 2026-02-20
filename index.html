@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pomodoro Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Pomodoro Timer</h1>
+    <div class="timer" id="timer">25:00</div>
+
+    <!-- iOS web app meta tags -->
+     <meta name="apple-mobile-web-app-capable" content="yes">
+     <meta name="apple-mobile-web-app-status-bar-style" content="default">
+     <link rel="apple-touch-icon" sizes="180x180" href="icons/app-icon-180.png">
+     <link rel="apple-touch-icon" sizes="152x152" href="icons/app-icon-152.png">
+     <link rel="apple-touch-icon" sizes="120x120" href="icons/app-icon-120.png">
+
+
+    <!-- Controls split into two groups -->
+    <div class="controls">
+      <div class="top-controls">
+        <button id="start">Start</button>
+        <button id="pause">Pause</button>
+        <button id="reset">Reset</button>
+      </div>
+      <div class="bottom-controls">
+        <button id="shortBreak">Short Break</button>
+        <button id="longBreak">Long Break</button>
+      </div>
+    </div>
+
+    <!-- Floating theme toggle buttons -->
+    <div class="theme-toggle">
+        <div class="theme-bar"></div>
+        <button id="nightMode">
+          <img src="assets/dark.png" alt="nightMode" />
+        </button>
+        <button id="lightMode">
+          <img src="assets/light.png" alt="lightMode" />
+        </button>
+      </div>      
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+
+<audio id="alarmSound" src="HEY REPLACE ME" preload="auto"></audio>
